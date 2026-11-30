@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-11-30]
+
+### Added
+- **AI Tools:** free-legal-assist, Picard
+- **Document Management:** StetDoc
+- **Compliance & Regulatory Technology:** EU AI Act Toolkit (EU), Annexa (EU)
+- **eDiscovery & Litigation Support:** ms-purview-cli
+- **MCP Servers & AI Agent Tools for Law:** uk-legislation-mcp-server (UK), ris-austria-mcp-server (AT), brazil-legislation-mcp-server (BR)
+
 ## [2026-11-23]
 
 ### Added

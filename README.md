@@ -76,6 +76,8 @@ Tools and models that use AI to assist with legal work, from contract analysis t
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[free-legal-assist](https://github.com/bentito/free-legal-assist)** | Free, open source legal drafting and review workspace for solo lawyers and small firms. | TypeScript | Apache-2.0 | 2026-11-30 |
+| **[Picard](https://github.com/iamsaurabhc/picard-oss)** | Local-first legal document assistant for legal engineers that supports uploading PDFs and searching them with BM25-based retrieval. | JavaScript | Other | 2026-11-30 |
 | **[Legal AI Skills](https://github.com/rohasnagpal/legal-ai-skills)** | A collection of AI skills and setup scripts for configuring an AI-assisted law firm workflow. | JavaScript | MIT | 2026-10-26 |
 | **[LQ Plugin OSS](https://github.com/LegalQuants/lq-plugin-oss)** | Provider-neutral LegalQuants skills for litigators and transactional attorneys, covering cite-checking, redline reading, diligence, and playbook review. |  | Apache-2.0 | 2026-10-26 |
 | *<img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[Sara](https://github.com/tanko-r/AI-Associate)*** | *A specialized Claude Code plugin that operates as a senior AI law associate capable of handling complex legal work across multiple practice areas, currently focused on US real estate transactions, generating original legal documents and delegating research tasks to junior associate subagents. ⚠️ Stale (archived/removed)* | *Python* | No license | *2026-03-02* |
@@ -314,6 +316,7 @@ Systems for storing, organizing, and retrieving legal documents securely.
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[StetDoc](https://github.com/clauseo-ai/stetdoc)** | Open source CLI, MCP server, and library that lets AI agents edit Word .docx files with real tracked changes, aimed at contract redlining workflows. | Rust | Apache-2.0 | 2026-11-30 |
 | **[Docassemble](https://github.com/jhpyle/docassemble)** | Open-source expert system for guided interviews and document assembly built on Python, YAML, and Markdown, automating legal form completion and helping self-represented litigants. | Python, YAML | MIT | 2026-03-02 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine)** | Rapid deployment framework by Suffolk Legal Innovation & Technology Lab that converts paper court forms into interactive web applications. | Python, YAML | MIT | 2026-03-02 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[docassemble-ALWeaver](https://github.com/SuffolkLITLab/docassemble-ALWeaver)** | Code generation tool that automatically generates draft docassemble interviews from existing legal documents in PDF or DOCX format. | Python, YAML | MIT | 2026-03-02 |
@@ -503,6 +506,8 @@ Tools for regulatory compliance, sanctions screening, policy monitoring, and aut
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[EU AI Act Toolkit](https://github.com/artemhobotun/EU-AI-Act-Toolkit)** | Practical readiness toolkit for the EU AI Act with a starter pack, vendor assessment pack, checklists, and templates for compliance teams. | HTML | MIT | 2026-11-30 |
+| <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[Annexa](https://github.com/ayminovitch/annexa)** | Compliance-as-code tool that finds AI systems in a codebase and maps them to EU AI Act obligations. | Python | Apache-2.0 | 2026-11-30 |
 | <img src="https://flagcdn.com/w20/vn.png" width="20" height="15" alt="VN"> **[vn-law-check](https://github.com/mhfed/vn-law-check)** | Agent skill that audits website and mobile app code against Vietnamese data protection, e-commerce, cybersecurity and AI laws, reporting the affected file, line and legal provision. | Shell | Other | 2026-11-02 |
 | **[OpenSanctions](https://github.com/opensanctions/opensanctions)** | An open database of international sanctions data, persons of interest, and politically exposed persons (PEPs) for KYC/AML compliance screening. | Python | MIT | 2026-03-02 |
 | **[Watchman](https://github.com/moov-io/watchman)** | A high-performance AML/CTF/KYC sanctions screening tool written in Go that searches against OFAC and other global watchlists via an HTTP API. | Go | Apache-2.0 | 2026-03-02 |
@@ -559,6 +564,7 @@ Software for electronically stored information (ESI) collection, processing, rev
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[ms-purview-cli](https://github.com/aberoham/ms-purview-cli)** | Command-line client for Microsoft Purview eDiscovery (Premium) via Microsoft Graph, for running tenant-wide mail searches and exports from the terminal. | Rust | MIT | 2026-11-30 |
 | **[FreeEed](https://github.com/shmsoft/FreeEed)** | An open-source, AI-enabled eDiscovery platform that processes over 1,400 file types including PST, MS Office, and images with OCR for document review, search, and production. | Java | Apache-2.0 | 2026-03-02 |
 | **[Autopsy](https://github.com/sleuthkit/autopsy)** | A widely-used digital forensics platform with a graphical interface to The Sleuth Kit, used by law enforcement, military, and corporate examiners to investigate computers and recover evidence for legal proceedings. | Java | No license | 2026-03-02 |
 | **[Mattermost Legal Hold](https://github.com/mattermost/mattermost-plugin-legal-hold)** | A Mattermost plugin enabling administrators to place users on legal hold for a defined time period, with daily data collection and export capabilities for litigation compliance. | Go | Other | 2026-03-02 |
@@ -707,6 +713,9 @@ Model Context Protocol servers, AI agent frameworks, and tooling specifically de
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[uk-legislation-mcp-server](https://github.com/cyanheads/uk-legislation-mcp-server)** | MCP server for searching and reading UK legislation at any point in time, resolving citations, and tracking amendments. | TypeScript | Apache-2.0 | 2026-11-30 |
+| <img src="https://flagcdn.com/w20/at.png" width="20" height="15" alt="AT"> **[ris-austria-mcp-server](https://github.com/cyanheads/ris-austria-mcp-server)** | MCP server for searching Austrian consolidated federal and state law, court decisions, and the federal law gazette via the official RIS service. | TypeScript | Apache-2.0 | 2026-11-30 |
+| <img src="https://flagcdn.com/w20/br.png" width="20" height="15" alt="BR"> **[brazil-legislation-mcp-server](https://github.com/cyanheads/brazil-legislation-mcp-server)** | MCP server for searching Brazilian federal legislation, reading published and consolidated texts, and tracing amendments. | TypeScript | Apache-2.0 | 2026-11-30 |
 | <img src="https://flagcdn.com/w20/cn.png" width="20" height="15" alt="CN"> **[china-law-mcp](https://github.com/THUboran/china-law-mcp)** | Local MCP server for searching Chinese statutes and verifying citations, so LLM-generated legal references can be checked against the source text. | Python | MIT | 2026-11-23 |
 | <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[uk-legal-mcp](https://github.com/paulieb89/uk-legal-mcp)** | An MCP server for UK legal research covering case law, legislation, Hansard, bills, committees, HMRC guidance, and OSCOLA citations. | Python | MIT | 2026-10-26 |
 | <img src="https://flagcdn.com/w20/in.png" width="20" height="15" alt="IN"> **[indian-legal-mcp](https://github.com/CHANDAN2901/indian-legal-mcp)** | MCP servers for Indian legal research combining IndianKanoon case law, a user-supplied Supabase database, and live web search. | Python | MIT | 2026-10-26 |
