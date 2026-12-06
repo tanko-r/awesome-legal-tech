@@ -252,6 +252,7 @@ Platforms and tools for legal research, case law discovery, and statutory inform
 | <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[jurisd](https://github.com/russellbrenner/jurisd)** | A local-first research and drafting workbench for Australian and New Zealand law that traces claims to primary legislation and case law sources. | TypeScript | Apache-2.0 | 2026-11-16 |
 | **[Git for Global Law](https://github.com/lexifina/global-law)** | A set of git repositories holding national legislation and case law as dated commit histories so any provision can be viewed as of any date. | HTML | CC0-1.0 | 2026-11-16 |
 | **[LawThinker](https://github.com/RUC-NLPIR/LawThinker-agent)** | A research legal agent that performs deep retrieval over legal sources and verifies the procedural compliance of its reasoning steps. | Python | MIT | 2026-11-16 |
+| <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[EUR-Lex Scraper](https://apify.com/andreaajohansen/eur-lex-cellar)** | Exports EU regulations, directives and decisions from the Publications Office CELLAR database as structured rows with CELEX number, in-force status, EuroVoc subjects, ELI, PDF links and optional full text, for compliance teams and legal-tech developers. | JavaScript | Not FOSS | 2026-12-06 |
 
 ## Contract Management
 
