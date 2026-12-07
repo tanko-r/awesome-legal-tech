@@ -581,6 +581,7 @@ Software for electronically stored information (ESI) collection, processing, rev
 | **[Phileas](https://github.com/philterd/phileas)** | Java engine for finding and redacting PII and PHI in text and PDF documents according to configurable policies, usable in document review and production pipelines. | Java | Apache-2.0 | 2026-08-10 |
 | **[ThreadLight](https://github.com/samspade21/ThreadLight)** | Open-source macOS app for reviewing Slack Enterprise legal-hold exports locally, letting legal teams collect, search, review, and produce Slack evidence without uploading it to a hosted service. | Swift | Apache-2.0 | 2026-08-17 |
 | **[Exculpata](https://github.com/Exculpata/exculpata)** | Local-first discovery review workspace for criminal defense teams that returns cited answers from uploaded discovery material (alpha). | Python | Apache-2.0 | 2026-10-12 |
+| **[pst-search](https://github.com/KD5RYN/pst-search)** | Local search engine for Outlook PST files using SQLite full-text search, for reviewing mailbox collections in discovery and investigations. | Python, Node.js | MIT | 2026-12-07 |
 
 ## Legal Analytics & Prediction
 
