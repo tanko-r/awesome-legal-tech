@@ -309,6 +309,7 @@ Software for law firms and legal departments to manage cases, clients, time, and
 | <img src="https://flagcdn.com/w20/cn.png" width="20" height="15" alt="CN"> **[LawyerCaseTool-Local-Offline](https://github.com/lizilaywer/LawyerCaseTool-Local-Offline)** | Local, offline case-folder management tool for Chinese legal practitioners to organize case directories on their own machines. | Python | Other | 2026-07-20 |
 | **[Iuris-Soft](https://github.com/createrivabu/Iuris-Soft)** | Open-source legal management system for law firms and legal departments covering case tracking, document management, contracts, IP renewals, billing, and time tracking. | Python, Django | No license | 2026-07-27 |
 | **[LawLink](https://github.com/lawflow-boop/LawLink)** | Self-hosted, open-source case and practice management system for small law firms and solo practitioners covering intake, conflict checks, case tracking, financial records, and archiving. | TypeScript, Next.js | MIT | 2026-08-03 |
+| **[Openfront Law Firm](https://github.com/openshiporg/openfront-law-firm)** | Practice management for law firms covering intake, conflicts, matters, time tracking, billing, and client sharing. | TypeScript, Next.js, KeystoneJS, PostgreSQL | MIT | 2026-12-10 |
 
 ## Document Management
 
