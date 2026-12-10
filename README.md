@@ -582,6 +582,7 @@ Software for electronically stored information (ESI) collection, processing, rev
 | **[ThreadLight](https://github.com/samspade21/ThreadLight)** | Open-source macOS app for reviewing Slack Enterprise legal-hold exports locally, letting legal teams collect, search, review, and produce Slack evidence without uploading it to a hosted service. | Swift | Apache-2.0 | 2026-08-17 |
 | **[Exculpata](https://github.com/Exculpata/exculpata)** | Local-first discovery review workspace for criminal defense teams that returns cited answers from uploaded discovery material (alpha). | Python | Apache-2.0 | 2026-10-12 |
 | **[pst-search](https://github.com/KD5RYN/pst-search)** | Local search engine for Outlook PST files using SQLite full-text search, for reviewing mailbox collections in discovery and investigations. | Python, Node.js | MIT | 2026-12-07 |
+| **[ChatExhibit](https://github.com/martincrescenzo-dotcom/chatexhibit)** | Browser-based tool that converts WhatsApp, Telegram, iMessage/SMS, Slack and other chat exports into a numbered, exhibit-labelled transcript PDF recording the SHA-256 hash of the original export, processing files locally without upload; free chat-style PDF, optional paid exhibit edition. | JavaScript | No license | 2026-12-10 |
 
 ## Legal Analytics & Prediction
 
