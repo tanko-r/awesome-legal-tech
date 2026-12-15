@@ -655,6 +655,7 @@ Specialized tools for privacy impact assessments, consent management, DSAR autom
 | **[Consent Management Platform](https://github.com/68publishers/consent-management-platform)** | Self-hosted platform for managing GDPR-compliant website cookie consent and the consent widget. | PHP | Other | 2026-08-10 |
 | **[stella anonymize](https://github.com/stella/anonymize)** | Local-first PII detection and anonymization library for text and legal documents, used as the anonymization engine behind the stella legal workspace. | Rust | Apache-2.0 | 2026-08-17 |
 | <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[tarteaucitron.js](https://github.com/AmauriC/tarteaucitron.js)** | JavaScript cookie consent manager for GDPR compliance with per-service controls and Google Consent Mode v2 support, for website operators. | JavaScript | MIT | 2026-10-12 |
+| <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[au-app-adm-checker](https://github.com/jeremy665/au-app-adm-checker)** | Zero-dependency CLI and ES module for Australian Privacy Act 1988 APP 1.7-1.9 automated decision-making (ADM) disclosure screening, OAIC clause draft generation, and CSV governance registers. | JavaScript | MIT | 2026-12-14 |
 
 ## Legal Workflow Automation
 
