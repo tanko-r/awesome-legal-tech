@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-12-15]
+
+### Added
+- **Legal Research:** lean-us-law (US), romania-law (RO), nomystria-polskie-prawo-lean (PL), Find Case Law — Custom API Client (UK)
+- **eDiscovery & Litigation Support:** pstsmith
+- **MCP Servers & AI Agent Tools for Law:** contracko-skills
+
+### Changed
+- Marked `salikhussain71-code/PAKGOV-RAG-project` as stale (last updated: archived/removed)
+- Marked `GovReady/govready-q` as stale (last updated: 2024-12)
+
 ## [2026-12-07]
 
 ### Added
