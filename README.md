@@ -155,6 +155,7 @@ Tools and models that use AI to assist with legal work, from contract analysis t
 | <img src="https://flagcdn.com/w20/br.png" width="20" height="15" alt="BR"> **[Advocacia Aberta](https://github.com/emidio-trancoso/advocacia-aberta)** | Open, agent-executable legal method for Brazilian lawyers with curated STF and STJ case law, statutes, precedents, and local protocol engines. | Python | MIT | 2026-10-12 |
 | <img src="https://flagcdn.com/w20/fi.png" width="20" height="15" alt="FI"> **[claude-for-legal-finland](https://github.com/akunikkola/claude-for-legal-finland)** | Open-source Claude skills and plugins for Finnish legal work, connecting to Finlex and Finnish case law sources for lawyers. | JavaScript | MIT | 2026-10-12 |
 | **[AI WorkDeck](https://github.com/AI-WorkDeck/aiworkdeck)** | Open source workspace for AI-assisted document work, starting with legal drafting and review, with reviewable agent edits, source-linked references, and three-way document merges. | Java | AGPL-3.0 | 2026-10-19 |
+| <img src="https://flagcdn.com/w20/de.png" width="20" height="15" alt="DE"> **[Eisengallus recht-skills](https://github.com/Eisengallus/recht-skills)** | Eight agent skills for lawyers that review German legal texts for wording, logic, method, evidence, claim structure, standard terms and citation form, rather than covering individual areas of law. | Markdown | MIT | 2026-12-21 |
 
 ## Law-Focused LLMs & Fine-Tuned Models
 
