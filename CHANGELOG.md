@@ -6,6 +6,42 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-12-15]
+
+### Added
+- **Legal Research:** lean-us-law (US), romania-law (RO), nomystria-polskie-prawo-lean (PL), Find Case Law — Custom API Client (UK)
+- **eDiscovery & Litigation Support:** pstsmith
+- **MCP Servers & AI Agent Tools for Law:** contracko-skills
+
+### Changed
+- Marked `salikhussain71-code/PAKGOV-RAG-project` as stale (last updated: archived/removed)
+- Marked `GovReady/govready-q` as stale (last updated: 2024-12)
+
+## [2026-12-07]
+
+### Added
+- **eDiscovery & Litigation Support:** pst-search
+
+## [2026-11-30]
+
+### Added
+- **AI Tools:** free-legal-assist, Picard
+- **Document Management:** StetDoc
+- **Compliance & Regulatory Technology:** EU AI Act Toolkit (EU), Annexa (EU)
+- **eDiscovery & Litigation Support:** ms-purview-cli
+- **MCP Servers & AI Agent Tools for Law:** uk-legislation-mcp-server (UK), ris-austria-mcp-server (AT), brazil-legislation-mcp-server (BR)
+
+## [2026-11-23]
+
+### Added
+- **MCP Servers & AI Agent Tools for Law:** china-law-mcp (CN)
+
+### Changed
+- Marked `Law-AI/mildsum` as stale (last updated: 2024-11)
+- Marked `AI-Growth-Lab/PatentSBERTa` as stale (last updated: 2024-11)
+- Marked `odin33g/family-court-strategist` as stale (last updated: archived/removed)
+- Marked `jackson-jpeg/ecfiler` as stale (last updated: archived/removed)
+
 ## [2026-11-16]
 
 ### Added
