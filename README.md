@@ -827,6 +827,7 @@ Newsletters, courses, conferences, and communities for legal technology learning
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[Stanford Legal AI Lab](https://hazyresearch.stanford.edu/)** | Research lab producing legal benchmarks, datasets, and models for advancing legal AI research. | | — | 2026-03-02 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[Harvard Law School Library Innovation Lab](https://law.harvard.edu/library/innovation/)** | Develops tools and resources for legal research innovation and open legal data access. | | — | 2026-03-02 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[LIL Law Skills Hub](https://github.com/harvard-lil/lawskills-hub)** | Openly licensed collection of AI-agent skills for legal education, written and vetted by Harvard Law School's Library Innovation Lab and installable in Claude, ChatGPT, or compatible agents. | Python | No license | 2026-08-03 |
+| <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[Understand AI: AI in legal practice](https://understandai.com.au/guides/ai-legal-practice)** | Free plain-English guide for Australian law firms on using generative AI with client confidentiality and supervision in mind, with a nine-question self-check. Not legal advice. | | — | 2026-12-19 |
 
 ## Advanced Legal Tools & Citation Systems
 
