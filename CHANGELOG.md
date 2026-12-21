@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-12-21]
+
+### Added
+- **Legal Research:** openlaw-in (IN), lebanese-legislation
+- **Practice Management:** Togavsu
+- **eDiscovery & Litigation Support:** Tracer, jev-tar
+- **MCP Servers & AI Agent Tools for Law:** Saudi Legal AI
+
+### Changed
+- Marked `ngu-tek/Norwegian-law-mcp` as stale (last updated: archived/removed)
+
 ## [2026-12-15]
 
 ### Added
