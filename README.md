@@ -481,6 +481,7 @@ Academic datasets, models, and tools for legal natural language processing resea
 | **[JuDDGES](https://github.com/pwr-ai/JuDDGES)** | Research toolkit and datasets for judicial decision data gathering, encoding, and sharing, supporting reproducible legal NLP data pipelines. | Jupyter Notebook | Apache-2.0 | 2026-08-31 |
 | <img src="https://flagcdn.com/w20/it.png" width="20" height="15" alt="IT"> **[giurisprudenza-db](https://github.com/Synthos-Logic/giurisprudenza-db)** | Open database of Italian case law in Markdown, with Cassation criminal rulings flagged by the Massimario office and the full Constitutional Court archive since 1956, each linked to the official source. | Python, Markdown | MIT | 2026-10-05 |
 | <img src="https://flagcdn.com/w20/jp.png" width="20" height="15" alt="JP"> **[JLaw-CiteGraph](https://github.com/yabooung/jp-law-citation-graph)** | Deterministic citation graph and search index of Japanese statutory law, built without an LLM and published as code, a PyPI package, and a dataset. | Python | Apache-2.0 | 2026-10-05 |
+| **[regllm](https://github.com/esploro-group/regllm)** | Command-line tool for legal technologists and compliance teams that turns regulation text into cited question-and-answer data for fine-tuning and testing language models, with a deterministic grader; it does not train models. | Python | MIT | 2026-12-21 |
 
 ### Public Datasets
 
