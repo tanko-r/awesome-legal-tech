@@ -815,6 +815,8 @@ Model Context Protocol servers, AI agent frameworks, and tooling specifically de
 | <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[CaseNode](https://github.com/casenode-ai/casenode)** | A Claude Code plugin and hosted MCP server for UK case law research, covering 290k+ judgments with a citation graph, citation validation and treatment tracing; a free API key is available at [casenode.ai](https://casenode.ai). | Markdown | MIT | 2026-11-08 |
 | **[legalize-mcp](https://github.com/matematicsolutions/legalize-mcp)** | A read-only, self-hostable MCP server over a law-as-git corpus of legislation from 32 jurisdictions as versioned Markdown with ELI-style citations. | Python | Apache-2.0 | 2026-11-16 |
 | **[Fontes](https://github.com/ykarapazar/fontes)** | MCP server that reads case law and legislation from court and government websites when asked, for 125 jurisdictions, and links each result to the original. | Python, MCP | Apache-2.0 | 2026-11-28 |
+| <img src="https://flagcdn.com/w20/id.png" width="20" height="15" alt="ID"> **[Pasal.id MCP](https://github.com/Aturio/pasal-id-mcp)** | Hosted Streamable HTTP MCP server (OAuth 2.1) and agent skills for researching 200,000+ Indonesian national and regional regulations and Constitutional Court (MK) decisions with source links. | Remote MCP (HTTP), Markdown | AGPL-3.0 | 2026-12-20 |
+| **[Aturio Regional Law MCPs](https://github.com/Aturio/aturio-readers)** | Hosted Streamable HTTP MCP servers (OAuth 2.1) and Claude Code plugins for searching statutes and court judgments across Singapore (laws.sg), Malaysia (mylaw.my), Brunei (bruneilaws.com), and Sri Lanka (srilaws.com). | Remote MCP (HTTP), Markdown | AGPL-3.0 | 2026-12-20 |
 
 ## Legal Education & Communities
 
