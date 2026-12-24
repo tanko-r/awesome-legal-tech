@@ -728,6 +728,7 @@ Model Context Protocol servers, AI agent frameworks, and tooling specifically de
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[ExhibitView Legaltech Intelligence](https://github.com/exhibitview-net/legaltech-intelligence)** | Free, read-only hosted MCP server that gives AI assistants, legal tech builders and researchers legaltech funding rounds, acquisitions and legal conferences, with a source link on every record. | TypeScript | MIT | 2026-12-24 |
 | **[Saudi Legal AI](https://github.com/SMSMy/saudi-legal-ai)** | Local MCP server that retrieves verbatim, cited text from Saudi laws and regulations without API keys or network calls at query time. | Python | MIT | 2026-12-21 |
 | **[contracko-skills](https://github.com/contracko/contracko-skills)** | Agent skills for the Contracko contract-management MCP server, letting AI agents work with contract records. | Python | MIT | 2026-12-15 |
 | <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[uk-legislation-mcp-server](https://github.com/cyanheads/uk-legislation-mcp-server)** | MCP server for searching and reading UK legislation at any point in time, resolving citations, and tracking amendments. | TypeScript | Apache-2.0 | 2026-11-30 |
