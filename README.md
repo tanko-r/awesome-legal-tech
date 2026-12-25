@@ -855,6 +855,7 @@ Specialized tools for citation analysis, contract comparison, and legal research
 | ***[autocite](https://github.com/zgbrenner/autocite)*** | *Tool that turns an AI assistant into a legal-citation specialist for Bluebook formatting, for lawyers and legal engineers drafting citation-heavy documents. ⚠️ Stale (archived/removed)* | *Python* | MIT | *2026-08-03* |
 | **[KrokAI Law](https://github.com/igorsaevets/krokai-law)** | Offline tool that verifies every legal quotation in a document against the actual source text on disk and flags mismatches before filing, built for immigration attorneys and others who rely on AI-drafted legal text. | Python | MIT | 2026-08-17 |
 | **[bluebook (Zotero CSL style)](https://github.com/danepps/bluebook)** | Improved Zotero Citation Style Language (CSL) style for rendering Bluebook-format legal citations in law review articles, also usable with other CSL-compatible processors like Pandoc. | | CC-BY-SA-4.0 | 2026-09-14 |
+| <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[Fazan](https://github.com/vazome/fazan)** | Command-line tool with agent skills that retrieves the wording of a law on the dates of a case and checks quotations against the official text, for legal researchers and people handling their own case, covering Spain, the EU, UK legislation, and the European Court of Human Rights. | Python | MIT | 2026-12-25 |
 
 ## Notable Proprietary Legal AI Tools
 
