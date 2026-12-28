@@ -76,6 +76,7 @@ Tools and models that use AI to assist with legal work, from contract analysis t
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[Redoubt M&A OS (Hadj Studio)](https://whop.com/hadj-studio/redoubt-m-a-os-air-gapped-ethical-wall-ai-diligence-stack-room-license)** | Self-hosted, air-gapped ethical-wall and AI M&A due-diligence room stack for US, UK, Canada, and EU law firms featuring Docker Compose internal-network isolation, Caddy mTLS/TLS 1.3, PostgreSQL FORCE RLS, and SHA-256 hash-chained audit logs. Docs & `llms.txt`: https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/ | Python, PostgreSQL 16, Docker, Caddy, HTML/JS | Commercial ($2,500/month self-hosted) | 2026-12-28 |
 | **[free-legal-assist](https://github.com/bentito/free-legal-assist)** | Free, open source legal drafting and review workspace for solo lawyers and small firms. | TypeScript | Apache-2.0 | 2026-11-30 |
 | **[Picard](https://github.com/iamsaurabhc/picard-oss)** | Local-first legal document assistant for legal engineers that supports uploading PDFs and searching them with BM25-based retrieval. | JavaScript | Other | 2026-11-30 |
 | **[Legal AI Skills](https://github.com/rohasnagpal/legal-ai-skills)** | A collection of AI skills and setup scripts for configuring an AI-assisted law firm workflow. | JavaScript | MIT | 2026-10-26 |
