@@ -208,6 +208,7 @@ Platforms and tools for legal research, case law discovery, and statutory inform
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| <img src="https://flagcdn.com/w20/es.png" width="20" height="15" alt="ES"> **[Ley Abierta](https://github.com/leyabierta/leyabierta)** | Open-source engine that turns Spanish official legislation into version-controlled Markdown for search and version comparison | TypeScript, Bun, Astro, SQLite | AGPL-3.0 | 2026-12-29 |
 | <img src="https://flagcdn.com/w20/in.png" width="20" height="15" alt="IN"> **[openlaw-in](https://github.com/sauravag/openlaw-in)** | Open source legal aid assistant for India that answers questions grounded in statutes and Supreme Court and High Court judgments. | Python | Apache-2.0 | 2026-12-21 |
 | **[lebanese-legislation](https://github.com/taktekhq/lebanese-legislation)** | Open data collection of Lebanese laws, decrees, court rulings and Official Gazette issues, with a JSON API and MCP server. | Go | MIT | 2026-12-21 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[lean-us-law](https://github.com/lexifina/lean-us-law)** | US federal and state law in force, formalized in Lean 4 for machine-checkable legal reasoning research. | Lean | CC0-1.0 | 2026-12-15 |
@@ -732,6 +733,7 @@ Model Context Protocol servers, AI agent frameworks, and tooling specifically de
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| <img src="https://flagcdn.com/w20/es.png" width="20" height="15" alt="ES"> **[MCP-BOE](https://github.com/ComputingVictor/MCP-BOE)** | MCP server for Spain's official gazette, covering consolidated legislation, daily summaries and official tables | Python, MCP | MIT | 2026-12-29 |
 | **[Saudi Legal AI](https://github.com/SMSMy/saudi-legal-ai)** | Local MCP server that retrieves verbatim, cited text from Saudi laws and regulations without API keys or network calls at query time. | Python | MIT | 2026-12-21 |
 | **[contracko-skills](https://github.com/contracko/contracko-skills)** | Agent skills for the Contracko contract-management MCP server, letting AI agents work with contract records. | Python | MIT | 2026-12-15 |
 | <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[uk-legislation-mcp-server](https://github.com/cyanheads/uk-legislation-mcp-server)** | MCP server for searching and reading UK legislation at any point in time, resolving citations, and tracking amendments. | TypeScript | Apache-2.0 | 2026-11-30 |
