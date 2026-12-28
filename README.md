@@ -208,6 +208,7 @@ Platforms and tools for legal research, case law discovery, and statutory inform
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| <img src="https://flagcdn.com/w20/co.png" width="20" height="15" alt="CO"> **[Exequible](https://exequible.com)** | Hosted MCP server for searching and verifying Colombian legislation and case law from an AI assistant or agent, with links to official sources. | MCP, OAuth | Not FOSS | 2026-12-28 |
 | <img src="https://flagcdn.com/w20/in.png" width="20" height="15" alt="IN"> **[openlaw-in](https://github.com/sauravag/openlaw-in)** | Open source legal aid assistant for India that answers questions grounded in statutes and Supreme Court and High Court judgments. | Python | Apache-2.0 | 2026-12-21 |
 | **[lebanese-legislation](https://github.com/taktekhq/lebanese-legislation)** | Open data collection of Lebanese laws, decrees, court rulings and Official Gazette issues, with a JSON API and MCP server. | Go | MIT | 2026-12-21 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[lean-us-law](https://github.com/lexifina/lean-us-law)** | US federal and state law in force, formalized in Lean 4 for machine-checkable legal reasoning research. | Lean | CC0-1.0 | 2026-12-15 |
