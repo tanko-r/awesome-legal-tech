@@ -819,6 +819,7 @@ Model Context Protocol servers, AI agent frameworks, and tooling specifically de
 | <img src="https://flagcdn.com/w20/gb.png" width="20" height="15" alt="UK"> **[CaseNode](https://github.com/casenode-ai/casenode)** | A Claude Code plugin and hosted MCP server for UK case law research, covering 290k+ judgments with a citation graph, citation validation and treatment tracing; a free API key is available at [casenode.ai](https://casenode.ai). | Markdown | MIT | 2026-11-08 |
 | **[legalize-mcp](https://github.com/matematicsolutions/legalize-mcp)** | A read-only, self-hostable MCP server over a law-as-git corpus of legislation from 32 jurisdictions as versioned Markdown with ELI-style citations. | Python | Apache-2.0 | 2026-11-16 |
 | **[Fontes](https://github.com/ykarapazar/fontes)** | MCP server that reads case law and legislation from court and government websites when asked, for 125 jurisdictions, and links each result to the original. | Python, MCP | Apache-2.0 | 2026-11-28 |
+| <img src="https://flagcdn.com/w20/ch.png" width="20" height="15" alt="CH"> **[ZeroLog Public Records Observatory](https://records.zerolog.ch/api)** | Hosted read-only Streamable HTTP MCP server (12 tools, no auth) for searching official Swiss and EU public records: procurement notices (SIMAP, EU TED), legislation (Fedlex, EUR-Lex), parliamentary items (Curia Vista), and Swiss commercial/cantonal gazettes (SHAB, Dec 2026 onward). Independent, not government-affiliated. | Remote MCP (HTTP) | Not FOSS | 2026-12-28 |
 
 ## Legal Education & Communities
 
