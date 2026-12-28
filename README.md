@@ -76,6 +76,7 @@ Tools and models that use AI to assist with legal work, from contract analysis t
 
 | Name | Description | Tech Stack | License | Date Added |
 |------|-------------|------------|---------|------------|
+| **[Law Firm Skills](https://github.com/sammollaei/law-firm-skills)** | Free collection of 24 MIT-licensed Agent Skills that help an AI assistant plan the day, prepare meetings, and hand off work for lawyers and law firm owners. Output is AI-generated and needs attorney review. | Markdown (Agent Skills) | MIT | 2026-12-23 |
 | **[free-legal-assist](https://github.com/bentito/free-legal-assist)** | Free, open source legal drafting and review workspace for solo lawyers and small firms. | TypeScript | Apache-2.0 | 2026-11-30 |
 | **[Picard](https://github.com/iamsaurabhc/picard-oss)** | Local-first legal document assistant for legal engineers that supports uploading PDFs and searching them with BM25-based retrieval. | JavaScript | Other | 2026-11-30 |
 | **[Legal AI Skills](https://github.com/rohasnagpal/legal-ai-skills)** | A collection of AI skills and setup scripts for configuring an AI-assisted law firm workflow. | JavaScript | MIT | 2026-10-26 |
