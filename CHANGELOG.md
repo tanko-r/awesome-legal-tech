@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-12-28]
+
+### Added
+- **Legal Ontologies & Knowledge Graphs:** lean-cn-law (CN), Lawlean (KR)
+- **Privacy & Data Protection:** mdoc
+- **Legal Workflow Automation:** Lewo (PL)
+
+### Changed
+- Marked `derekgan08/CaseAce-law-firm-management-system-backend` as stale (last updated: 2024-12)
+- Marked `AI-Hub-Admin/LawAgent` as stale (last updated: 2024-12)
+
 ## [2026-12-21]
 
 ### Added
