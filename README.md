@@ -43,6 +43,7 @@ Entries marked with a flag icon are designed for or specific to that jurisdictio
 | <img src="https://flagcdn.com/w20/vn.png" width="20" height="15" alt="VN"> | Vietnam |
 | <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> | Australia |
 | <img src="https://flagcdn.com/w20/ng.png" width="20" height="15" alt="NG"> | Nigeria |
+| <img src="https://flagcdn.com/w20/ro.png" width="20" height="15" alt="RO"> | Romania |
 
 ## Contents
 
@@ -508,6 +509,7 @@ Academic datasets, models, and tools for legal natural language processing resea
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[US Traffic Ticket Court & Payment Portal Data](https://github.com/odebo/us-traffic-ticket-data)** | Official court names, payment portals, fine schedules, points rules and traffic-school rules for 185 US cities across 21 states. Court and payment URLs are taken from the courts and city governments themselves, not from a commercial directory. Ships as CSV, JSON and JSONL. | | CC0-1.0 | 2026-10-15 |
 | <img src="https://flagcdn.com/w20/us.png" width="20" height="15" alt="US"> **[US State LLC Formation Fees](https://github.com/zylarai/us-state-llc-fees)** | Open table of the fee to form an LLC and the yearly cost to keep it in each US state and DC, with filing form, filing office, online portal and newspaper publication rule; each row cites official state pages and its check date, versioned on Zenodo (DOI 10.5281/zenodo.24404984). | | CC-BY-4.0 | 2026-11-25 |
 | <img src="https://flagcdn.com/w20/ng.png" width="20" height="15" alt="NG"> **[Nigerian Law Corpus](https://github.com/s4nniyusuf/nigerian-legal-corpus)** | A corpus of Nigerian legal texts including the 1999 Constitution, selected Acts and Lagos tenancy law, structured for retrieval, RAG and legal NLP. |  | CC-BY-4.0 | 2026-11-16 |
+| <img src="https://flagcdn.com/w20/ro.png" width="20" height="15" alt="RO"> **[executare-silita-ro](https://github.com/execwise/executare-silita-ro)** | Open guide and JSON/CSV datasets on civil enforcement in Romania for bailiffs and their staff: glossary, procedural deadlines, the statutory enforcement fee scale and VAT rates, each entry with its article-level legal basis. Published by [ExecWise](https://execwise.ro). | Python | CC-BY-4.0 | 2026-12-15 |
 
 ## Compliance & Regulatory Technology
 
