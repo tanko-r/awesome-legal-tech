@@ -665,6 +665,7 @@ Specialized tools for privacy impact assessments, consent management, DSAR autom
 | <img src="https://flagcdn.com/w20/eu.png" width="20" height="15" alt="EU"> **[tarteaucitron.js](https://github.com/AmauriC/tarteaucitron.js)** | JavaScript cookie consent manager for GDPR compliance with per-service controls and Google Consent Mode v2 support, for website operators. | JavaScript | MIT | 2026-10-12 |
 | <img src="https://flagcdn.com/w20/fr.png" width="20" height="15" alt="FR"> **[RAGbase Shield](https://github.com/ragbase/ragbase-shield)** | Local, reversible tool that replaces names, addresses and bank details in French client files with codes before a lawyer sends them to Claude, and puts the real names back on the lawyer's computer in the final document. | Python | Apache-2.0 | 2026-11-18 |
 | **[mdoc](https://github.com/lawkitt/mdoc)** | Replaces names and contact details in sensitive documents with aliases on-device before AI use, then restores them in the reply; for desktop, iOS and Android. | Rust | GPL-3.0 | 2026-12-28 |
+| <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[HadesHelm](https://github.com/yungSNAT/HadesHelm)** | Offline Rust CLI that prepares Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses for the user to send directly. | Rust | AGPL-3.0 | 2027-01-01 |
 
 ## Legal Workflow Automation
 
