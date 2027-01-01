@@ -258,6 +258,7 @@ Platforms and tools for legal research, case law discovery, and statutory inform
 | <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[jurisd](https://github.com/russellbrenner/jurisd)** | A local-first research and drafting workbench for Australian and New Zealand law that traces claims to primary legislation and case law sources. | TypeScript | Apache-2.0 | 2026-11-16 |
 | **[Git for Global Law](https://github.com/lexifina/global-law)** | A set of git repositories holding national legislation and case law as dated commit histories so any provision can be viewed as of any date. | HTML | CC0-1.0 | 2026-11-16 |
 | **[LawThinker](https://github.com/RUC-NLPIR/LawThinker-agent)** | A research legal agent that performs deep retrieval over legal sources and verifies the procedural compliance of its reasoning steps. | Python | MIT | 2026-11-16 |
+| <img src="https://flagcdn.com/w20/au.png" width="20" height="15" alt="AU"> **[PaulGoodman](https://github.com/ryanduguid/PaulGoodman)** | Offline Rust CLI and SQLite FTS5 index for building a searchable collection of in-force Commonwealth tax legislation from Australia's Federal Register of Legislation, with source provenance. | Rust, SQLite | Apache-2.0 | 2027-01-01 |
 
 ## Contract Management
 
