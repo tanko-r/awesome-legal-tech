@@ -289,6 +289,7 @@ Tools for drafting, reviewing, negotiating, and managing legal contracts.
 | **[ContractIQ](https://github.com/StephaneWamba/ContractIQ)** | Document intelligence platform combining clause extraction and RAG-based chat to help legal teams review contracts and surface risk with cited evidence. | Python | No license | 2026-08-03 |
 | **[Procurement AI Assistant](https://github.com/arunbalajiraju-proc/procurement-ai-assistant)** | Open library of reusable AI agent skills for procurement, sourcing, and contract negotiation workflows. | | MIT | 2026-08-10 |
 | **[Aakd](https://github.com/aaked-app/aakd)** | Self-hostable contract operations workspace for reviewed, source-linked obligations, owners, deadlines, approvals, and completion evidence. | TypeScript, Next.js | AGPL-3.0 | 2026-08-17 |
+| **[Engross](https://github.com/artob/engross)** | Command-line tool and Rust library that typesets legal documents written in Markdown, such as agreements, NDAs, and board consents, as PDFs ready to sign. | Rust, Typst | Unlicense | 2027-01-02 |
 
 ## Practice Management
 
